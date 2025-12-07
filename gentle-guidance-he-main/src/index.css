@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Sand Beige #EFE9E4 */
+    --background: 36 33% 93%;
+    --foreground: 25 25% 30%;
+
+    /* Warm Clay #D7C0AE */
+    --card: 36 33% 93%;
+    --card-foreground: 25 25% 30%;
+
+    --popover: 36 33% 93%;
+    --popover-foreground: 25 25% 30%;
+
+    /* Dark Coffee Brown #5E4A3A */
+    --primary: 25 25% 30%;
+    --primary-foreground: 36 33% 93%;
+
+    /* Warm Clay #D7C0AE */
+    --secondary: 30 30% 77%;
+    --secondary-foreground: 25 25% 30%;
+
+    /* Light Sage #D9E2D1 */
+    --muted: 90 23% 85%;
+    --muted-foreground: 25 20% 45%;
+
+    /* Blush Pink #EED4D8 */
+    --accent: 350 44% 88%;
+    --accent-foreground: 25 25% 30%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 36 33% 93%;
+
+    /* Soft borders */
+    --border: 30 25% 85%;
+    --input: 30 25% 85%;
+    --ring: 25 25% 30%;
+
+    --radius: 1rem;
+
+    /* Custom semantic tokens */
+    --sage: 90 23% 85%;
+    --clay: 30 30% 77%;
+    --blush: 350 44% 88%;
+    --coffee: 25 25% 30%;
+
+    --sidebar-background: 36 33% 93%;
+    --sidebar-foreground: 25 25% 30%;
+    --sidebar-primary: 25 25% 30%;
+    --sidebar-primary-foreground: 36 33% 93%;
+    --sidebar-accent: 90 23% 85%;
+    --sidebar-accent-foreground: 25 25% 30%;
+    --sidebar-border: 30 25% 85%;
+    --sidebar-ring: 25 25% 30%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-['Heebo'] antialiased;
+    direction: rtl;
+  }
+}
